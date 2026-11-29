@@ -43,7 +43,7 @@ Web para alojar los materiales que usaremos en el [módulo práctico]{.underline
 #### Bloque Excel
 
 
-- [Slides (Intro a Excel)](./slides/slides_08_intro-a-excel_x.html){target="_blank"} 
+- [Slides (Intro a Excel)](./slides/slides_08_intro-a-excel.html){target="_blank"} 
 
 - [Datos xlsx para gráficos](./guiones/ejemplos_graficos.xlsx){target="_blank"}
 
