@@ -66,7 +66,7 @@ Web para alojar los materiales que usaremos en el [módulo práctico]{.underline
 
 ## 2. Logística
 
-- [Etherpad](https://etherpad.wikimedia.org/p/pjperez){target="_blank"}
+- -   [**Framapad**](https://hebdo.framapad.org/p/pjperez)({target="_blank"}.
 
 - [Posit Cloud Project](https://posit.cloud/content/8706947)
 
