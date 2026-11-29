@@ -39,7 +39,7 @@
     "href": "index.html#recursos-adicionales",
     "title": "{{< var my_title_web >}}",
     "section": "3. Recursos adicionales",
-    "text": "3. Recursos adicionales\nPrimero un libro fantástico sobre Ciencia de Datos con R:\n\nR for Data Science (2ª ed). La primera edición está aquí, y la la 1ª ed. en castellano aquí\n\nAdicionalmente, 3 cursos (míos) sobre Ciencia de Datos:\n\nProgramación y manejo de datos con R\nCreación de documentos reproducibles con R y Quarto\nCurso de introducción a R, SFPIE"
+    "text": "3. Recursos adicionales\nPrimero un libro fantástico sobre Ciencia de Datos con R:\n\nR for Data Science (2ª ed). La primera edición está aquí, y la 1ª ed. en castellano aquí\n\nAdicionalmente, 3 cursos (míos) sobre Ciencia de Datos:\n\nProgramación y manejo de datos con R\nCreación de documentos reproducibles con R y Quarto\nCurso de introducción a R, SFPIE"
   },
   {
     "objectID": "index.html#software",

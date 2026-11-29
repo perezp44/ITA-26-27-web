@@ -1,5 +1,5 @@
 ---
-#title: "ITA 25-26 (grup M; módul practic) "
+#title: "ITA 26-27 (grup M; módul practic) "
 toc: true
 link-external-newwindow: true
 ---
@@ -83,7 +83,7 @@ Web para alojar los materiales que usaremos en el [módulo práctico]{.underline
 
 Primero un libro fantástico sobre Ciencia de Datos con R: 
 
-- [R for Data Science (2ª ed)](https://r4ds.hadley.nz/). La primera edición está [aquí](https://r4ds.had.co.nz/){target="_blank"}, y la la 1ª ed. en castellano  [aquí](https://es.r4ds.hadley.nz/){target="_blank"} 
+- [R for Data Science (2ª ed)](https://r4ds.hadley.nz/). La primera edición está [aquí](https://r4ds.had.co.nz/){target="_blank"}, y la 1ª ed. en castellano  [aquí](https://es.r4ds.hadley.nz/){target="_blank"} 
 
 
  Adicionalmente, 3 cursos (míos) sobre Ciencia de Datos:  
@@ -105,7 +105,7 @@ Primero un libro fantástico sobre Ciencia de Datos con R:
 
 ::: {.callout-note appearance="minimal" icon="false"}
 
-- En el curso usaremos principalmente **2 programas**: [R](https://cran.r-project.org/){target="_blank"} y [RStudio](https://www.rstudio.com/products/rstudio/download/# download){target="_blank"}. 
+- En el curso usaremos principalmente **2 programas**: [R](https://cran.r-project.org/){target="_blank"} y [RStudio](https://docs.posit.co/ide/user/#rstudio-ide-oss-downloads){target="_blank"}. 
 
 - Es muy-muy recomendable venir al curso con **tu propio ordenador** ([trae también un ratón]{.underline})
 
@@ -136,7 +136,7 @@ Primero un libro fantástico sobre Ciencia de Datos con R:
 <br>
 
 ::: {.content-hidden}
-## 6. Más cosas
+## 5. Más cosas
 
 ### Entrega de trabajos
 
