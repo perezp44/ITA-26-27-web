@@ -63,6 +63,8 @@ Web para alojar los materiales que usaremos en el [módulo práctico]{.underline
 
 - [Algunos gráficos con datos de los exámenes (xlsx)](./guiones/algunos_graficos_con_datos_examenes.xlsx){target="_blank"}
 
+- [Datos originales de los exámenes (xlsx)](./guiones/datos_ex_originales.xlsx){target="_blank"}
+
 
 <br>
 
